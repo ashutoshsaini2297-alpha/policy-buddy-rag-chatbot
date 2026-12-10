@@ -1,23 +1,18 @@
-# Policy Buddy Rag Chatbot
+# Policy Buddy — Hospital Policy Retrieval Prototype
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 4
-**Author:** Ashutosh Saini
+**Course:** Prompt Engineering, AI & ML for Healthcare Managers | MBA Healthcare Management  
+**Purpose:** Demonstrate retrieval and abstention over a small synthetic hospital policy collection.
 
-## Objective
-RAG chatbot over hospital SOPs with similarity search and cited answers.
+## Run
+```bash
+python -m unittest -v
+python demo.py
+```
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+Ask a question such as “Where is the OPD registration counter?” The demo ranks local Markdown policies by lexical overlap and returns the selected source. Unsupported or tied questions should abstain.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## What this is—and is not
+This is a lightweight lexical retrieval baseline, not vector search, embedding-based retrieval, an LLM-powered RAG application, or a deployed chatbot. Policy files are synthetic examples.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Academic extension
+Build a test set with paraphrases, synonyms, multi-hop questions, conflicting policy versions and out-of-scope questions. Measure Recall@k, MRR, citation correctness, answer faithfulness and abstention quality. Add policy owner, effective date and version metadata before using any real policy corpus.
